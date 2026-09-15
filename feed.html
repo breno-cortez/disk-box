@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feed — Diskbox</title>
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="wordmark" href="index.html">
+      <img src="assets/logo.svg" alt="">
+      <span>diskbox</span>
+    </a>
+    <nav class="main-nav">
+      <a href="feed.html" class="active">Feed</a>
+      <a href="explorar.html">Explorar</a>
+      <a href="perfil.html">Diário</a>
+    </nav>
+    <div class="header-actions">
+      <div class="search-box">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input type="text" placeholder="Buscar álbuns, artistas...">
+      </div>
+      <a href="perfil.html" class="avatar">B</a>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+  <div class="app-layout">
+    <aside class="app-sidebar">
+      <a class="active" href="feed.html">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19V6a2 2 0 012-2h9l5 5v10a2 2 0 01-2 2H6a2 2 0 01-2-2z"/></svg>
+        Feed
+      </a>
+      <a href="explorar.html">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        Explorar
+      </a>
+      <a href="perfil.html">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21a8 8 0 10-16 0"/><circle cx="12" cy="7" r="4"/></svg>
+        Perfil
+      </a>
+      <a href="#">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16M4 12h10M4 18h7"/></svg>
+        Listas
+      </a>
+      <div class="sidebar-block">
+        <h4>Sua semana</h4>
+        <a href="#" style="color:var(--cream-dim); font-size:0.85rem; padding-left:14px;">6 álbuns ouvidos</a>
+      </div>
+    </aside>
+
+    <main>
+      <div class="page-title-row">
+        <h2 class="mt-0" style="margin-bottom:0;">Atividade recente</h2>
+        <a class="btn btn-primary btn-small" href="explorar.html">Registrar um álbum</a>
+      </div>
+      <div data-feed></div>
+    </main>
+
+    <aside>
+      <div class="aside-block">
+        <h4>Em alta essa semana</h4>
+        <div data-trending></div>
+      </div>
+      <div class="aside-block">
+        <h4>Listas da comunidade</h4>
+        <div data-lists></div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

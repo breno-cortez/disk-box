@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explorar — Diskbox</title>
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="wordmark" href="index.html">
+      <img src="assets/logo.svg" alt="">
+      <span>diskbox</span>
+    </a>
+    <nav class="main-nav">
+      <a href="feed.html">Feed</a>
+      <a href="explorar.html" class="active">Explorar</a>
+      <a href="perfil.html">Diário</a>
+    </nav>
+    <div class="header-actions">
+      <div class="search-box">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input type="text" placeholder="Buscar álbuns, artistas...">
+      </div>
+      <a href="perfil.html" class="avatar">B</a>
+    </div>
+  </div>
+</header>
+
+<div class="container" style="padding-top:44px; padding-bottom:80px;">
+  <div class="page-title-row">
+    <h1 class="mt-0" style="margin-bottom:0;">Explorar o catálogo</h1>
+  </div>
+
+  <div class="search-box" style="max-width:420px; margin-bottom:28px;">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+    <input type="text" placeholder="Buscar por álbum ou artista..." data-explore-search>
+  </div>
+
+  <div class="filter-row">
+    <button class="chip active" data-genre-chip="Tudo">Tudo</button>
+    <button class="chip" data-genre-chip="Synth-Pop">Synth-Pop</button>
+    <button class="chip" data-genre-chip="Indie Rock">Indie Rock</button>
+    <button class="chip" data-genre-chip="Hardcore">Hardcore</button>
+    <button class="chip" data-genre-chip="Bedroom Pop">Bedroom Pop</button>
+    <button class="chip" data-genre-chip="MPB Experimental">MPB Experimental</button>
+    <button class="chip" data-genre-chip="Synthwave">Synthwave</button>
+    <button class="chip" data-genre-chip="Post-Punk">Post-Punk</button>
+    <button class="chip" data-genre-chip="Hip-Hop">Hip-Hop</button>
+    <button class="chip" data-genre-chip="Neo-Soul">Neo-Soul</button>
+    <button class="chip" data-genre-chip="Sertanejo Alternativo">Sertanejo Alternativo</button>
+    <button class="chip" data-genre-chip="Grunge">Grunge</button>
+    <button class="chip" data-genre-chip="Dream Pop">Dream Pop</button>
+  </div>
+
+  <div class="album-grid dense" data-explore-grid></div>
+</div>
+
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

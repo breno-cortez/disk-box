@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Álbum — Diskbox</title>
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="wordmark" href="index.html">
+      <img src="assets/logo.svg" alt="">
+      <span>diskbox</span>
+    </a>
+    <nav class="main-nav">
+      <a href="feed.html">Feed</a>
+      <a href="explorar.html" class="active">Explorar</a>
+      <a href="perfil.html">Diário</a>
+    </nav>
+    <div class="header-actions">
+      <div class="search-box">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input type="text" placeholder="Buscar álbuns, artistas...">
+      </div>
+      <a href="perfil.html" class="avatar">B</a>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+  <div class="app-layout no-aside" style="grid-template-columns: 1fr;">
+    <main>
+      <div class="album-hero">
+        <div class="album-hero-cover" data-field="cover"></div>
+        <div class="album-hero-info">
+          <span class="genre-tag" data-field="genre">Gênero</span>
+          <h1 data-field="title">Título do álbum</h1>
+          <div class="by">de <span data-field="artist">Artista</span> · <span data-field="year-genre">Ano</span></div>
+
+          <div class="rating-row">
+            <span class="stars-big" data-field="stars">★★★★</span>
+            <span class="num" data-field="rating">4.5</span>
+            <span class="count" data-field="count">avaliações</span>
+          </div>
+
+          <div>
+            <div style="font-size:0.85rem; color:var(--cream-dim); margin-bottom:6px;">Sua nota</div>
+            <div class="rate-widget" aria-label="Avaliar este álbum">
+              <button data-value="1" aria-label="1 estrela">★</button>
+              <button data-value="2" aria-label="2 estrelas">★</button>
+              <button data-value="3" aria-label="3 estrelas">★</button>
+              <button data-value="4" aria-label="4 estrelas">★</button>
+              <button data-value="5" aria-label="5 estrelas">★</button>
+            </div>
+          </div>
+
+          <div class="album-actions">
+            <button class="btn btn-primary">Registrar no diário</button>
+            <button class="btn btn-ghost">Adicionar à lista</button>
+          </div>
+        </div>
+      </div>
+
+      <div style="display:grid; grid-template-columns: 1fr 320px; gap:48px;">
+        <div>
+          <h3>Faixas</h3>
+          <div class="tracklist" data-tracklist></div>
+
+          <h3 style="margin-top:44px;">Críticas da comunidade</h3>
+          <div>
+            <article class="review-card">
+              <div class="review-cover" style="background:linear-gradient(160deg,#dfa75a,#7a3220)"></div>
+              <div>
+                <div class="review-head">
+                  <span class="avatar" style="width:22px;height:22px;font-size:0.6rem;">T</span>
+                  <span class="user">Théo</span>
+                  <span class="handle">@theo.vinil</span>
+                  <span class="stars">★★★★★</span>
+                </div>
+                <p class="review-text">Um disco que recompensa quem escuta com fone de ouvido e paciência. Nada aqui está ali por acaso.</p>
+              </div>
+            </article>
+            <article class="review-card">
+              <div class="review-cover" style="background:linear-gradient(160deg,#93335e,#2a0f1d)"></div>
+              <div>
+                <div class="review-head">
+                  <span class="avatar" style="width:22px;height:22px;font-size:0.6rem;">B</span>
+                  <span class="user">Bia</span>
+                  <span class="handle">@bia.rosa</span>
+                  <span class="stars">★★★★</span>
+                </div>
+                <p class="review-text">Produção impecável. Perde meio ponto porque o encerramento poderia ser mais ousado.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div>
+          <div class="aside-block">
+            <h4>Distribuição de notas</h4>
+            <div class="distribution" data-distribution></div>
+          </div>
+          <div class="aside-block">
+            <h4>Se você curtiu isso</h4>
+            <div data-related></div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+<script>renderAlbumPage();</script>
+</body>
+</html>

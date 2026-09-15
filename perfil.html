@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Perfil — Diskbox</title>
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="wordmark" href="index.html">
+      <img src="assets/logo.svg" alt="">
+      <span>diskbox</span>
+    </a>
+    <nav class="main-nav">
+      <a href="feed.html">Feed</a>
+      <a href="explorar.html">Explorar</a>
+      <a href="perfil.html" class="active">Diário</a>
+    </nav>
+    <div class="header-actions">
+      <div class="search-box">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input type="text" placeholder="Buscar álbuns, artistas...">
+      </div>
+      <a href="perfil.html" class="avatar">B</a>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+  <div class="app-layout no-aside" style="grid-template-columns:1fr; padding-top:44px;">
+    <main>
+      <div class="profile-header">
+        <span class="avatar avatar-lg">B</span>
+        <div>
+          <h1 style="margin:0;">Breno</h1>
+          <p style="margin:6px 0 0;">Rock dos 90, MPB experimental e o que mais aparecer. Sempre em busca de um B-side esquecido.</p>
+        </div>
+      </div>
+      <div class="profile-stats">
+        <div><strong>238</strong><span>álbuns ouvidos</span></div>
+        <div><strong>191</strong><span>avaliações</span></div>
+        <div><strong>14</strong><span>listas</span></div>
+        <div><strong>76</strong><span>seguidores</span></div>
+      </div>
+
+      <div class="tabs">
+        <button class="active" data-tab-target="diario">Diário</button>
+        <button data-tab-target="favoritos">Favoritos</button>
+        <button data-tab-target="listas">Listas</button>
+      </div>
+
+      <div data-tab-panel="diario">
+        <div class="diary-row">
+          <span class="date">14 set</span>
+          <span class="diary-cover" style="background:linear-gradient(155deg,#e0742f,#2a0f1d)"></span>
+          <span><strong>Alta Mar</strong> — Deriva</span>
+          <span class="stars">★★★★★</span>
+        </div>
+        <div class="diary-row">
+          <span class="date">12 set</span>
+          <span class="diary-cover" style="background:linear-gradient(155deg,#dfa75a,#391526)"></span>
+          <span><strong>Órbita Sul</strong> — Marear</span>
+          <span class="stars">★★★★½</span>
+        </div>
+        <div class="diary-row">
+          <span class="date">09 set</span>
+          <span class="diary-cover" style="background:radial-gradient(circle at 30% 30%,#93335e,#170811)"></span>
+          <span><strong>Combustão</strong> — Nervo</span>
+          <span class="stars">★★★★★</span>
+        </div>
+        <div class="diary-row">
+          <span class="date">05 set</span>
+          <span class="diary-cover" style="background:linear-gradient(155deg,#7a3220,#170811)"></span>
+          <span><strong>Ronda Noturna</strong> — Beco 7</span>
+          <span class="stars">★★★★</span>
+        </div>
+        <div class="diary-row">
+          <span class="date">01 set</span>
+          <span class="diary-cover" style="background:conic-gradient(from 210deg,#dfa75a,#391526,#dfa75a)"></span>
+          <span><strong>Vidro Fosco</strong> — Manhã Cinza</span>
+          <span class="stars">★★★★</span>
+        </div>
+      </div>
+
+      <div data-tab-panel="favoritos" style="display:none;">
+        <div class="album-grid" style="grid-template-columns:repeat(4,1fr); max-width:600px;" data-album-grid data-limit="4"></div>
+      </div>
+
+      <div data-tab-panel="listas" style="display:none;">
+        <div class="aside-block" style="max-width:520px;">
+          <div data-lists></div>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
